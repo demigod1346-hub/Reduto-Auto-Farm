@@ -30,7 +30,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir project
-          unzip RedutoFarmCompanion-source.zip -d project
+          unzip RedutoFarmCompanion-source-fixed.zip -d project
 
       - name: Build APK
         working-directory: project
